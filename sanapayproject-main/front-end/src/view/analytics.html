@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr" class="dark-mode">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analytics - SanaPay</title>
+
+    <!-- Fonts & Icons -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Styles -->
+    <link rel="stylesheet" href="../css/account-dark.css">
+    <link rel="stylesheet" href="../css/ui-components.css">
+    <link rel="stylesheet" href="../css/analytics.css">
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+
+<body>
+
+    <script src="../controller/guards.js"></script>
+
+    <!-- Header -->
+    <header class="logo-header">
+        <div class="container">
+            <a href="index.html" class="brand-logo" aria-label="Accueil SanaPay">
+                <div class="logo-icon">S</div>
+                <span class="logo-text">SanaPay</span>
+            </a>
+
+            <div class="header-right">
+                <button class="theme-toggle" onclick="toggleTheme()" aria-label="Changer de thème">
+                    <i class="fas fa-moon"></i>
+                </button>
+
+                <nav class="header-nav">
+                    <a href="bills.html" class="nav-link">Factures</a>
+                    <a href="analytics.html" class="nav-link active">Analytics</a>
+                    <a href="account.html" class="nav-link">Compte</a>
+                </nav>
+
+                <button class="btn-logout-header" onclick="logout()" aria-label="Déconnexion">
+                    <i class="fas fa-sign-out-alt"></i>
+                    <span>Déconnexion</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main -->
+    <main class="dashboard-wrapper">
+        <div class="dashboard-container">
+
+            <!-- Page Header -->
+         <div class="analytics-hero">
+               <div class="analytics-hero-content">
+                   <div class="analytics-icon">
+                    <img src="../../assets/analytics.png" alt="Analytics Icon">
+                   </div>
+               <div>
+            <h1 class="analytics-title">Analytics Financiers</h1>
+            <p class="analytics-subtitle">
+                Analysez vos habitudes de dépenses et revenus
+            </p>
+        </div>
+    </div>
+</div>
+
+
+
+            <!-- Summary Stats -->
+            <div class="stats-card">
+                <div class="stats-header">
+                    <h2>Résumé Global</h2>
+                </div>
+
+                <div class="stats-grid auto-grid">
+                    <div class="stat-item">
+                        <div class="stat-icon"><i class="fas fa-wallet"></i></div>
+                        <div class="stat-content">
+                            <div class="stat-label">Solde Actuel</div>
+                            <div class="stat-value" id="currentBalance">0 MAD</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-item success">
+                        <div class="stat-icon"><i class="fas fa-arrow-down"></i></div>
+                        <div class="stat-content">
+                            <div class="stat-label">Total Dépôts</div>
+                            <div class="stat-value" id="totalDeposits">0 MAD</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-item danger">
+                        <div class="stat-icon"><i class="fas fa-arrow-up"></i></div>
+                        <div class="stat-content">
+                            <div class="stat-label">Total Retraits</div>
+                            <div class="stat-value" id="totalWithdrawals">0 MAD</div>
+                        </div>
+                    </div>
+
+                    <div class="stat-item warning">
+                        <div class="stat-icon"><i class="fas fa-file-invoice"></i></div>
+                        <div class="stat-content">
+                            <div class="stat-label">Factures au total</div>
+                            <div class="stat-value" id="pendingBills">0</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Charts -->
+            <div class="analytics-grid">
+
+                <!-- Monthly -->
+                <div class="chart-card span-2">
+                    <div class="chart-header">
+                        <h3>
+                            <i class="fas fa-chart-area"></i>
+                            Dépenses vs Revenus (12 derniers mois)
+                        </h3>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="monthlyChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Category -->
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>
+                            <i class="fas fa-chart-pie"></i>
+                            Répartition par Catégorie
+                        </h3>
+                    </div>
+                    <div class="chart-container center-content">
+                        <canvas id="categoryChart"></canvas>
+                    </div>
+                </div>
+
+                <!-- Top Bills -->
+                <div class="chart-card">
+                    <div class="chart-header">
+                        <h3>
+                            <i class="fas fa-trophy"></i>
+                            Top 5 Factures les Plus Élevées
+                        </h3>
+                    </div>
+                    <div id="topBillsContainer" class="transactions-list scroll-container">
+                        <p class="loading-text">Chargement...</p>
+                    </div>
+                </div>
+
+                <!-- Yearly -->
+                <div class="chart-card span-2">
+                    <div class="chart-header">
+                        <h3>
+                            <i class="fas fa-chart-line"></i>
+                            Évolution Annuelle
+                        </h3>
+                    </div>
+                    <div class="chart-container">
+                        <canvas id="yearlyChart"></canvas>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+    </main>
+
+    <!-- Scripts -->
+    <script src="../controller/analytics.js"></script>
+
+    <script>
+        function toggleTheme() {
+            document.documentElement.classList.toggle('dark-mode');
+            const isDark = document.documentElement.classList.contains('dark-mode');
+            localStorage.setItem('theme', isDark ? 'dark' : 'light');
+
+            document.querySelector('.theme-toggle i').className =
+                isDark ? 'fas fa-sun' : 'fas fa-moon';
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const savedTheme = localStorage.getItem('theme') || 'dark';
+            if (savedTheme === 'dark') {
+                document.documentElement.classList.add('dark-mode');
+                document.querySelector('.theme-toggle i').className = 'fas fa-sun';
+            }
+        });
+    </script>
+
+</body>
+</html>

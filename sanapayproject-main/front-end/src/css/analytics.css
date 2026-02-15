@@ -1,0 +1,385 @@
+/* =====================================
+   SANAPAY - ANALYTICS PAGE (CLEAN)
+===================================== */
+
+
+/* =====================================
+   NAVIGATION (RED STYLE)
+===================================== */
+
+.header-nav {
+    display: flex;
+    gap: 12px;
+    margin-right: 15px;
+}
+
+.nav-link {
+    background: linear-gradient(135deg, #ef4444, #dc2626);
+    color: #ffffff;
+    text-decoration: none;
+    padding: 8px 18px;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: all 0.25s ease;
+    box-shadow: 0 4px 12px rgba(239, 68, 68, 0.35);
+}
+
+.nav-link:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(239, 68, 68, 0.45);
+}
+
+.nav-link.active {
+    background: linear-gradient(135deg, #b91c1c, #991b1b);
+}
+
+
+/* =====================================
+   PAGE HEADER
+===================================== */
+
+/* =====================================
+   PREMIUM ANALYTICS HERO
+===================================== */
+
+.analytics-hero {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    border-radius: 22px;
+    padding: 40px;
+    margin-bottom: 30px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.25);
+}
+
+.analytics-hero::before {
+    content: "";
+    position: absolute;
+    top: -80px;
+    right: -80px;
+    width: 250px;
+    height: 250px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+    filter: blur(40px);
+}
+
+.analytics-hero-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    position: relative;
+    z-index: 2;
+}
+
+.analytics-icon {
+    width: 70px;
+    height: 70px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.analytics-icon img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.analytics-title {
+    font-size: 2.1rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+    letter-spacing: -0.02em;
+}
+
+.analytics-subtitle {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 400;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .analytics-hero {
+        padding: 28px;
+    }
+
+    .analytics-title {
+        font-size: 1.6rem;
+    }
+
+    .analytics-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 22px;
+    }
+}
+
+
+/* =====================================
+   STATS GRID
+===================================== */
+
+.auto-grid {
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+}
+
+
+/* =====================================
+   ANALYTICS GRID
+===================================== */
+
+.analytics-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px;
+    margin-top: 24px;
+}
+
+.span-2 {
+    grid-column: span 2;
+}
+
+@media (max-width: 992px) {
+    .analytics-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .span-2 {
+        grid-column: span 1;
+    }
+}
+
+
+/* =====================================
+   CHART CARDS
+===================================== */
+
+.chart-card {
+    background: var(--bg-secondary);
+    border-radius: 16px;
+    padding: 24px;
+    border: 1px solid var(--border-color);
+    min-height: 400px;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.chart-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transform: translateY(-2px);
+}
+
+.chart-header h3 {
+    font-size: 1.1rem;
+    color: var(--text-primary);
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* =====================================
+   CHART CONTAINER
+===================================== */
+
+.chart-container {
+    flex-grow: 1;
+    position: relative;
+}
+
+.center-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =====================================
+   TOP BILLS LIST
+===================================== */
+
+.scroll-container {
+    overflow-y: auto;
+    max-height: 300px;
+}
+
+.loading-text {
+    color: var(--text-tertiary);
+    padding: 20px;
+    text-align: center;
+}
+
+
+/* =====================================
+   CANVAS RESPONSIVE
+===================================== */
+
+canvas {
+    max-width: 100%;
+    height: auto !important;
+}
+
+
+/* =====================================
+   RESPONSIVE TWEAKS
+===================================== */
+
+@media (max-width: 600px) {
+
+    .page-title {
+        font-size: 1.5rem;
+    }
+
+    .analytics-avatar {
+        width: 50px;
+        height: 50px;
+        font-size: 1.2rem;
+    }
+
+    .chart-card {
+        padding: 18px;
+    }
+}
+/* =====================================
+   PREMIUM ANALYTICS HERO
+===================================== */
+
+.analytics-hero {
+    background: linear-gradient(135deg, #2563eb, #1e40af);
+    border-radius: 22px;
+    padding: 40px;
+    margin-bottom: 30px;
+    color: white;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(37, 99, 235, 0.25);
+}
+
+.analytics-hero::before {
+    content: "";
+    position: absolute;
+    top: -80px;
+    right: -80px;
+    width: 250px;
+    height: 250px;
+    background: rgba(255, 255, 255, 0.08);
+    border-radius: 50%;
+    filter: blur(40px);
+}
+
+.analytics-hero-content {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    position: relative;
+    z-index: 2;
+}
+
+.analytics-icon {
+    width: 75px;
+    height: 75px;
+    border-radius: 18px;
+    background: linear-gradient(135deg, #10b981, #059669);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 28px;
+    box-shadow: 0 10px 25px rgba(16, 185, 129, 0.4);
+}
+
+.analytics-title {
+    font-size: 2.1rem;
+    font-weight: 800;
+    margin-bottom: 6px;
+    letter-spacing: -0.02em;
+}
+
+.analytics-subtitle {
+    font-size: 1rem;
+    color: rgba(255, 255, 255, 0.85);
+    font-weight: 400;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .analytics-hero {
+        padding: 28px;
+    }
+
+    .analytics-title {
+        font-size: 1.6rem;
+    }
+
+    .analytics-icon {
+        width: 60px;
+        height: 60px;
+        font-size: 22px;
+    }
+}
+/* =====================================
+   TOP 5 FACTURES - STYLE PREMIUM
+===================================== */
+
+#topBillsContainer {
+    margin-top: 10px;
+}
+
+.bill-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 16px;
+    border-radius: 12px;
+    margin-bottom: 12px;
+    background: rgba(255,255,255,0.03);
+    transition: all 0.2s ease;
+}
+
+.bill-row:hover {
+    background: rgba(255,255,255,0.06);
+    transform: translateX(4px);
+}
+
+.bill-left {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.bill-rank {
+    background: linear-gradient(135deg, #f59e0b, #fbbf24);
+    color: #0f172a;
+    font-weight: 700;
+    font-size: 12px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    min-width: 35px;
+    text-align: center;
+}
+
+.bill-title {
+    font-weight: 500;
+    color: var(--text-primary);
+    text-transform: capitalize;
+}
+
+.bill-amount {
+    font-weight: 600;
+    color: #ef4444;
+    font-size: 14px;
+}
+
+.loading-text {
+    text-align: center;
+    padding: 40px;
+    color: var(--text-secondary);
+}

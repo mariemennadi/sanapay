@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description"
+    content="SanaPay – Envoyez, recevez et suivez vos paiements en toute sécurité. Gestion des factures et paiements en une seule interface." />
+  <title>SanaPay | Gestion des factures et paiements</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="../css/index.css" />
+  <link rel="icon" type="image/png" href="../../assets/favicon.png" />
+</head>
+
+<body>
+
+  <!-- Header -->
+  <header class="topbar" id="topbar">
+    <div class="container nav">
+       <!-- Logo -->
+    <a href="index.html" class="brand" aria-label="Accueil SanaPay">
+      <div class="logo-icon">S</div>
+      <span class="logo-text">SanaPay</span>
+    </a>
+
+      <nav class="nav-links">
+        <a href="#features" class="nav-link">Fonctionnalités</a>
+        <a href="#about" class="nav-link">À propos</a>
+        <a href="#pricing" class="nav-link">Tarifs</a>
+        <a href="login.html" class="btn-outline">Connexion</a>
+        <a href="register.html" class="btn-solid">Ouvrir un compte</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" aria-labelledby="hero-title">
+      <div class="hero-decoration">
+        <div class="decoration-circle circle-1"></div>
+        <div class="decoration-circle circle-2"></div>
+        <div class="decoration-circle circle-3"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="hero-left">
+          <span class="badge-tag">
+            <i class="fas fa-bolt"></i> Plateforme de paiement moderne
+          </span>
+          <h1 id="hero-title">
+            La façon moderne de<br />
+            <span class="gradient-text">gérer vos paiements</span><br />
+            et vos factures
+          </h1>
+          <p class="hero-description">
+            SanaPay vous permet d'envoyer, recevoir et suivre vos paiements
+            en toute sécurité, depuis une seule interface intuitive et puissante.
+          </p>
+          <div class="hero-actions">
+            <a href="register.html" class="btn-main">
+              <span>Créer un compte</span>
+              <i class="fas fa-arrow-right"></i>
+            </a>
+            <a href="#features" class="btn-secondary">
+              <i class="fas fa-play-circle"></i>
+              <span>Voir la démo</span>
+            </a>
+          </div>
+
+          <!-- Stats in Hero -->
+          <div class="hero-stats">
+            <div class="stat-item">
+              <div class="stat-number">
+                <span class="stat-value" data-stat="100">0</span>
+                <span class="stat-suffix">%</span>
+              </div>
+              <span class="stat-label">Sécurisé</span>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">
+                <span class="stat-value" data-stat="24">0</span>
+                <span class="stat-suffix">/7</span>
+              </div>
+              <span class="stat-label">Disponible</span>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">
+                <span class="stat-value" data-stat="0">0</span>
+                <span class="stat-suffix">€</span>
+              </div>
+              <span class="stat-label">Frais</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+  <div class="phone-mockup">
+    <img 
+  src="../../assets/sanapayimg.png"
+  alt="Application SanaPay affichée sur smartphone"
+  class="phone-image"
+/>
+
+  </div>
+</div>
+
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Fonctionnalités</span>
+          <h2>Tout ce dont vous avez besoin</h2>
+          <p>Des outils puissants pour gérer vos finances au quotidien</p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">
+              <div class="feature-icon invoices">
+                <i class="fas fa-file-invoice"></i>
+              </div>
+            </div>
+            <h3>Gestion des factures</h3>
+            <p>Création, modification et suivi des factures clients en quelques clics avec des modèles personnalisables.</p>
+            <a href="#" class="feature-link">
+              En savoir plus <i class="fas fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">
+              <div class="feature-icon payments">
+                <i class="fas fa-credit-card"></i>
+              </div>
+            </div>
+            <h3>Paiements sécurisés</h3>
+            <p>Simulation de paiements avec historique détaillé et traçabilité complète pour toutes vos transactions.</p>
+            <a href="#" class="feature-link">
+              En savoir plus <i class="fas fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">
+              <div class="feature-icon dashboard">
+                <i class="fas fa-chart-bar"></i>
+              </div>
+            </div>
+            <h3>Tableau de bord</h3>
+            <p>Vue globale des factures payées et impayées pour piloter votre activité avec des statistiques en temps réel.</p>
+            <a href="#" class="feature-link">
+              En savoir plus <i class="fas fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">
+              <div class="feature-icon analytics">
+                <i class="fas fa-chart-pie"></i>
+              </div>
+            </div>
+            <h3>Analyses & Rapports</h3>
+            <p>Obtenez des insights détaillés sur vos finances avec des rapports personnalisables et exportables.</p>
+            <a href="#" class="feature-link">
+              En savoir plus <i class="fas fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">
+              <div class="feature-icon automation">
+                <i class="fas fa-robot"></i>
+              </div>
+            </div>
+            <h3>Automatisation</h3>
+            <p>Automatisez vos rappels de paiement et vos factures récurrentes pour gagner du temps.</p>
+            <a href="#" class="feature-link">
+              En savoir plus <i class="fas fa-arrow-right"></i>
+            </a>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon-wrapper">
+              <div class="feature-icon mobile">
+                <i class="fas fa-mobile-alt"></i>
+              </div>
+            </div>
+            <h3>Application mobile</h3>
+            <p>Accédez à toutes vos données depuis votre smartphone avec notre application iOS et Android.</p>
+            <a href="#" class="feature-link">
+              En savoir plus <i class="fas fa-arrow-right"></i>
+            </a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+      <div class="container about-grid">
+        <div class="about-content">
+          <span class="section-tag">À propos</span>
+          <h2>Une plateforme pensée pour vous</h2>
+          <p class="about-description">
+            SanaPay est une plateforme conçue pour simplifier la gestion des factures et des paiements
+            des professionnels et des particuliers. Un outil unique pour tout centraliser,
+            sans paperasse et en toute sérénité.
+          </p>
+
+          <div class="about-features">
+            <div class="about-feature-item">
+              <div class="about-feature-icon">
+                <i class="fas fa-check-circle"></i>
+              </div>
+              <div>
+                <h4>Interface intuitive</h4>
+                <p>Design moderne et facile à utiliser</p>
+              </div>
+            </div>
+            <div class="about-feature-item">
+              <div class="about-feature-icon">
+                <i class="fas fa-check-circle"></i>
+              </div>
+              <div>
+                <h4>Support 24/7</h4>
+                <p>Assistance disponible à tout moment</p>
+              </div>
+            </div>
+            <div class="about-feature-item">
+              <div class="about-feature-icon">
+                <i class="fas fa-check-circle"></i>
+              </div>
+              <div>
+                <h4>Mises à jour régulières</h4>
+                <p>Nouvelles fonctionnalités chaque mois</p>
+              </div>
+            </div>
+          </div>
+
+          <a href="register.html" class="btn-main">
+            <span>Découvrir SanaPay</span>
+            <i class="fas fa-arrow-right"></i>
+          </a>
+        </div>
+
+        <div class="about-visual">
+          <div class="visual-decoration"></div>
+          <div class="stats-cards">
+            <div class="stats-card">
+              <div class="stats-card-icon">
+                <i class="fas fa-users"></i>
+              </div>
+              <div>
+                <h3>10,000+</h3>
+                <p>Utilisateurs actifs</p>
+              </div>
+            </div>
+            <div class="stats-card">
+              <div class="stats-card-icon">
+                <i class="fas fa-exchange-alt"></i>
+              </div>
+              <div>
+                <h3>50,000+</h3>
+                <p>Transactions mensuelles</p>
+              </div>
+            </div>
+            <div class="stats-card">
+              <div class="stats-card-icon">
+                <i class="fas fa-globe"></i>
+              </div>
+              <div>
+                <h3>20+</h3>
+                <p>Pays desservis</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="pricing-section">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Tarification</span>
+          <h2>Des plans adaptés à vos besoins</h2>
+          <p>Choisissez le plan qui vous correspond</p>
+        </div>
+
+        <div class="pricing-grid">
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3>Starter</h3>
+              <p>Pour les particuliers</p>
+            </div>
+            <div class="pricing-price">
+              <span class="currency">€</span>
+              <span class="amount">0</span>
+              <span class="period">/mois</span>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> 10 factures par mois</li>
+              <li><i class="fas fa-check"></i> Support par email</li>
+              <li><i class="fas fa-check"></i> Tableau de bord basique</li>
+              <li class="disabled"><i class="fas fa-times"></i> Automatisation</li>
+              <li class="disabled"><i class="fas fa-times"></i> Rapports avancés</li>
+            </ul>
+            <a href="register.html" class="btn-pricing">Commencer gratuitement</a>
+          </div>
+
+          <div class="pricing-card featured">
+            <div class="popular-badge">Populaire</div>
+            <div class="pricing-header">
+              <h3>Pro</h3>
+              <p>Pour les professionnels</p>
+            </div>
+            <div class="pricing-price">
+              <span class="currency">€</span>
+              <span class="amount">29</span>
+              <span class="period">/mois</span>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> Factures illimitées</li>
+              <li><i class="fas fa-check"></i> Support prioritaire</li>
+              <li><i class="fas fa-check"></i> Tableau de bord avancé</li>
+              <li><i class="fas fa-check"></i> Automatisation complète</li>
+              <li><i class="fas fa-check"></i> Rapports détaillés</li>
+            </ul>
+            <a href="register.html" class="btn-pricing">Démarrer l'essai gratuit</a>
+          </div>
+
+          <div class="pricing-card">
+            <div class="pricing-header">
+              <h3>Enterprise</h3>
+              <p>Pour les entreprises</p>
+            </div>
+            <div class="pricing-price">
+              <span class="currency">€</span>
+              <span class="amount">99</span>
+              <span class="period">/mois</span>
+            </div>
+            <ul class="pricing-features">
+              <li><i class="fas fa-check"></i> Tout du plan Pro</li>
+              <li><i class="fas fa-check"></i> Support dédié 24/7</li>
+              <li><i class="fas fa-check"></i> API personnalisée</li>
+              <li><i class="fas fa-check"></i> Comptes multi-utilisateurs</li>
+              <li><i class="fas fa-check"></i> Formation personnalisée</li>
+            </ul>
+            <a href="register.html" class="btn-pricing">Nous contacter</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="cta-section">
+      <div class="container cta-content">
+        <div class="cta-decoration"></div>
+        <h2>Prêt à simplifier vos paiements ?</h2>
+        <p>Ouvrez un compte en quelques minutes, sans engagement et commencez dès aujourd'hui.</p>
+        <a href="register.html" class="btn-cta">
+          <span>Créer un compte gratuit</span>
+          <i class="fas fa-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand">
+        <div class="footer-logo">
+          <div class="logo-icon">S</div>
+          <span class="logo-text">SanaPay</span>
+        </div>
+        <p>
+          SanaPay est une plateforme de paiement moderne qui simplifie
+          vos transactions quotidiennes en toute sécurité.
+        </p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+          <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Nos solutions</h4>
+        <ul>
+          <li><a href="#features">Fonctionnalités</a></li>
+          <li><a href="#pricing">Tarification</a></li>
+          <li><a href="#about">À propos</a></li>
+          <li><a href="#">Actualités</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Espace client</h4>
+        <ul>
+          <li><a href="login.html">Connexion</a></li>
+          <li><a href="register.html">Inscription</a></li>
+          <li><a href="#">Centre d'aide</a></li>
+          <li><a href="#">Politique de confidentialité</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Contactez-nous</h4>
+        <ul class="footer-contact">
+          <li><i class="fas fa-map-marker-alt"></i> Casablanca, Maroc</li>
+          <li><i class="fas fa-phone"></i> +212 5 22 00 00 00</li>
+          <li><i class="fas fa-envelope"></i> contact@sanapay.com</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 SanaPay – Tous droits réservés</p>
+    </div>
+  </footer>
+
+  <script>
+    // Stats Animation
+    document.addEventListener("DOMContentLoaded", () => {
+      const observerOptions = {
+        threshold: 0.5,
+        rootMargin: "0px"
+      };
+
+      const animateStats = (entries) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            const stats = entry.target.querySelectorAll(".stat-value");
+            stats.forEach(stat => {
+              const target = +stat.dataset.stat;
+              const duration = 1500;
+              const stepTime = Math.max(Math.floor(duration / target), 20);
+
+              let current = 0;
+              const timer = setInterval(() => {
+                current++;
+                stat.textContent = current;
+
+                if (current >= target) {
+                  stat.textContent = target;
+                  clearInterval(timer);
+                }
+              }, stepTime);
+            });
+            observer.unobserve(entry.target);
+          }
+        });
+      };
+
+      const observer = new IntersectionObserver(animateStats, observerOptions);
+      const heroStats = document.querySelector(".hero-stats");
+      if (heroStats) observer.observe(heroStats);
+    });
+
+    // Mobile Navigation Toggle
+    const navToggle = document.querySelector('.nav-toggle');
+    const navLinks = document.querySelector('.nav-links');
+
+    navToggle?.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      navToggle.classList.toggle('active');
+    });
+
+    // Smooth Scrolling
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth',
+            block: 'start'
+          });
+          navLinks.classList.remove('active');
+          navToggle.classList.remove('active');
+        }
+      });
+    });
+
+    // Navbar Scroll Effect
+    let lastScroll = 0;
+    const topbar = document.getElementById('topbar');
+
+    window.addEventListener('scroll', () => {
+      const currentScroll = window.pageYOffset;
+
+      if (currentScroll > 100) {
+        topbar.classList.add('scrolled');
+      } else {
+        topbar.classList.remove('scrolled');
+      }
+
+      lastScroll = currentScroll;
+    });
+  </script>
+</body>
+
+</html>

@@ -1,0 +1,17 @@
+<svg width="180" height="50" viewBox="0 0 180 50" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3B82F6"></stop>
+      <stop offset="100%" stop-color="#2563EB"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Icône -->
+  <rect x="0" y="5" width="40" height="40" rx="10" fill="url(#blueGradient)"></rect>
+  <text x="20" y="32" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Inter, Arial, sans-serif">S</text>
+
+  <!-- Texte -->
+  <text x="55" y="32" font-size="26" font-weight="600" fill="#111827" font-family="Inter, Arial, sans-serif">
+    SanaPay
+  </text>
+</svg>
